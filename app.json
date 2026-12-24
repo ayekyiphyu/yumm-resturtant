@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Yummy",
+    "slug": "yummy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "yummy",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.yummy.guide",
+      "infoPlist": {
+        "CFBundleAllowMixedLocalizations": true,
+        "LSApplicationQueriesSchemes": [
+          "comgooglemaps",
+          "maps"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "app.yummy.guide",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "blockedPermissions": [
+        "android.permission.ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "現在地を使って近くのミャンマー料理店を表示します。位置情報が送信されることはありません。"
+        }
+      ],
+      "expo-asset"
+    ],
+    "locales": {
+      "ja": "./locales/ja.json",
+      "en": "./locales/en.json",
+      "my": "./locales/my.json"
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
