@@ -114,3 +114,11 @@ likely to force a rework later.
 
 Package versions in `package.json` are from around Expo SDK 52 and may be
 behind. Run `npx expo install --check` after `npm install` to align them.
+
+### Demo Image 
+
+<img width="1918" height="988" alt="Screenshot 2026-12-24 at 20 41 28" src="https://github.com/user-attachments/assets/d6a421a5-6076-4430-aa0d-13add853a358" />
+<img width="1918" height="988" alt="Screenshot 2026-12-24 at 20 41 38" src="https://github.com/user-attachments/assets/c9f1b503-29a3-48ed-96ce-58cc25c0d37a" />
+<img width="1918" height="988" alt="Screenshot 2026-12-24 at 20 41 50" src="https://github.com/user-attachments/assets/d47b37c7-9fbe-457c-b9c0-e2da153ed3d1" />
+<img width="1918" height="988" alt="Screenshot 2026-12-24 at 20 41 56" src="https://github.com/user-attachments/assets/5eef1c11-af7b-4282-beec-5d24a5c78413" />
+
